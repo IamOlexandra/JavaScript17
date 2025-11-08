@@ -1,0 +1,15 @@
+#gallery * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#gallery li img {
+    width: 400px;
+    height: auto;
+    margin: 10px;
+}
+#gallery {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+}
